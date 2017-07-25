@@ -3,7 +3,7 @@ Simplicity and Performance First
 It must be easy enough to teach a child and fast enough to cause innovation.
 
 ## Layer PlayGround
-Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feed forward, or recurrent.
+Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feedforward, or recurrent.
 
 Layer idea types:
 * Convolutional
