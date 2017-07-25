@@ -6,7 +6,7 @@ It must be easy enough to teach a child and fast enough to cause innovation.
 Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feedforward, or recurrent.
 
 Layer idea types:
-* Convolutional
+* Convolutional (example https://github.com/harthur-org/brain.js/blob/convolutional/src/convolutional/cnn.js)
 * Sigmoid
 * Relu
 * Product
