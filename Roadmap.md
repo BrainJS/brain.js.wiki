@@ -62,7 +62,7 @@ new Recurrent({
 ```js
 import { Recurrent, layer } from 'brain.js';
 const { input, lstm, output } = layer;
-const net = new FeedForward({
+const net = new Recurrent({
   inputLayer: () => input({ width: 2 })
   hiddenLayers: [
     (input, previousOutput) => lstm({ width: 3 }, input, previousOutput),
