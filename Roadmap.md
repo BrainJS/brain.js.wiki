@@ -5,6 +5,10 @@ It must be easy enough to teach a child and fast enough to cause innovation.
 ## Layer PlayGround
 Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feedforward, or recurrent.
 
+## GPU Accelerated
+We've put in a considerable amount of work to achieve gpu acceleration, and will eventually be fully gpu, in all networks.
+The desired library where much of the work has been done is http://gpu.rocks.
+
 ## Easy concepts
 The concepts of recurrent and feedforward have always seemed like completely different networks when really there are a few very simple things that make them different.  We want to make them so easy anyone can use them:
 
@@ -81,8 +85,11 @@ net.run([1, 0]); // [1]
 net.run([1, 1]); // [0]
 ```
 
-## GPU Acceleration
-We've put in a considerable amount of work to achieve gpu acceleration, and will eventually be fully gpu, in all networks.
-The desired library where much of the work has been done is http://gpu.rocks.
+## Removal of `brain.recurrent`
+`brain.recurrent` provided a nice means of learning to simplify how to expose the concept of recurrent to the public, in v2 recurrent will essentially become the `Recurrent` class, so we can remove `brain.recurrent`, and continue development there.
 
-v3: Unsupervised learning
+## Distributed learning research
+More to come.
+
+
+v3: Unsupervised learning, spiking neural networks, distributed learning
