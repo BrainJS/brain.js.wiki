@@ -10,7 +10,7 @@ The concepts of recurrent and feedforward have always seemed like completely dif
 
 ### FeedForward class overview
 ```js
-const net = new FeedForward({
+new FeedForward({
   inputLayer: () => { /* return an instantiated layer here */ }
   hiddenLayers: [
     (input) => { /* return an instantiated layer here */ },
@@ -46,12 +46,15 @@ net.run([1, 1]); // [0]
 
 ### Recurrent class overview
 ```js
-import { Recurrent } from 'brain.js';
-
-const net = new Recurrent({
-  inputLayer: // a function that returns an instantiated layer
-  hiddenLayers: // an array of functions that returns an instantiated layer
-  outputLayer: // a function that returns an instantiated layer
+new Recurrent({
+inputLayer: () => { /* return an instantiated layer here */ }
+  hiddenLayers: [
+    (input, previousOutput) => { /* return an instantiated layer here */ },
+    /* more layers? by all means... */
+    /* `input` here is the output from the previous layer */
+    /* `previousOutput` is what came out of this layer previously, hence recurrent */
+  ]
+  outputLayer: (input) => { /* return an instantiated layer here */ }
 });
 ```
 
