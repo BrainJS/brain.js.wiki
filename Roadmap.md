@@ -47,7 +47,7 @@ net.run([1, 1]); // [0]
 ### Recurrent class overview
 ```js
 new Recurrent({
-inputLayer: () => { /* return an instantiated layer here */ }
+  inputLayer: () => { /* return an instantiated layer here */ }
   hiddenLayers: [
     (input, previousOutput) => { /* return an instantiated layer here */ },
     /* more layers? by all means... */
@@ -56,6 +56,29 @@ inputLayer: () => { /* return an instantiated layer here */ }
   ]
   outputLayer: (input) => { /* return an instantiated layer here */ }
 });
+```
+
+### Recurrent class usage example (xor)
+```js
+import { Recurrent, layer } from 'brain.js';
+const { input, lstm, output } = layer;
+const net = new FeedForward({
+  inputLayer: () => input({ width: 2 })
+  hiddenLayers: [
+    (input, previousOutput) => lstm({ width: 3 }, input, previousOutput),
+  ]
+  outputLayer: input => output({ width: 1 }, input)
+});
+net.train([
+  { input: [0, 0], output: [0] },
+  { input: [0, 1], output: [1] },
+  { input: [1, 0], output: [1] },
+  { input: [1, 1], output: [0] }
+]);
+net.run([0, 0]); // [0]
+net.run([0, 1]); // [1]
+net.run([1, 0]); // [1]
+net.run([1, 1]); // [0]
 ```
 
 ## GPU Acceleration
