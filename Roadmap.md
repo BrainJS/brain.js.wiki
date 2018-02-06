@@ -69,7 +69,7 @@ const net = new Recurrent({
   inputLayer: () => input({ width: 2 }),
   hiddenLayers: [
     (input) => {
-      const recurrence = random({ width: 3, height: 4 });
+      const recurrence = random({ width: 3 });
       return lstm({ width: 3 }, input, recurrence);
     }
   ],
