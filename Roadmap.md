@@ -64,12 +64,12 @@ new Recurrent({
 ### Recurrent class usage example (xor)
 ```js
 import { Recurrent, layer } from 'brain.js';
-const { input, random, lstm, output } = layer;
+const { input, lstm, peephole, output } = layer;
 const net = new Recurrent({
   inputLayer: () => input({ width: 2 }),
   hiddenLayers: [
     (input) => {
-      const recurrence = random({ width: 3 });
+      const recurrence = peephole({ width: 3 });
       return lstm({ width: 3 }, input, recurrence);
     }
   ],
