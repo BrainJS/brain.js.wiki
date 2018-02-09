@@ -68,10 +68,7 @@ const { input, lstm, peephole, output } = layer;
 const net = new Recurrent({
   inputLayer: () => input({ width: 2 }),
   hiddenLayers: [
-    (input) => {
-      const recurrence = peephole({ width: 3 });
-      return lstm({ width: 3 }, input, recurrence);
-    }
+    (input, recurrentInput) => lstm({ width: 3 }, recurrentInput, input)
   ],
   outputLayer: input => output({ width: 1 }, input)
 });
