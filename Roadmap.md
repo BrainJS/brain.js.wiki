@@ -53,9 +53,10 @@ net.run([1, 1]); // [0]
 new Recurrent({
   inputLayer: () => { /* return an instantiated layer here */ }
   hiddenLayers: [
-    (input) => { /* return an instantiated layer here */ },
+    (input, recurrentInput) => { /* return an instantiated layer here */ },
     /* more layers? by all means... */
     /* `input` here is the output from the previous layer */
+    /* `recurrentInput` here is the output from the previous recurse, or zeros on first go */
   ]
   outputLayer: (input) => { /* return an instantiated layer here */ }
 });
