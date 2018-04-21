@@ -28,6 +28,7 @@ Here are a few links to tutorials from others that have written tutorials about 
 
 [A mouse movement prediction](https://codepen.io/rafaelcastrocouto/pen/jzMRwe)
 
+[You can build a neural network in JavaScript even if you don’t really understand neural networks](https://itnext.io/you-can-build-a-neural-network-in-javascript-even-if-you-dont-really-understand-neural-networks-e63e12713a3)
 
 [Brain.js Gitter community](https://gitter.im/brain-js/Lobby)
 
