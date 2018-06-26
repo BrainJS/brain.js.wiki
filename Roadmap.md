@@ -91,5 +91,5 @@ net.run([1, 1]); // [0]
 ## Distributed learning research
 More to come.
 
-
-v3: Unsupervised learning, spiking neural networks, distributed learning
+v3: OpenCL support
+v4: Unsupervised learning, spiking neural networks, distributed learning
