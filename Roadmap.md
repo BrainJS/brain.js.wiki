@@ -92,4 +92,5 @@ net.run([1, 1]); // [0]
 More to come.
 
 v3: OpenCL support
+
 v4: Unsupervised learning, spiking neural networks, distributed learning
