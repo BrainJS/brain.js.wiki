@@ -93,4 +93,4 @@ More to come.
 
 v3: OpenCL support
 
-v4: Unsupervised learning, spiking neural networks, distributed learning
+v4: Unsupervised learning, spiking neural networks, distributed learning, GAN's
