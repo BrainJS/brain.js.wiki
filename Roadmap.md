@@ -2,6 +2,23 @@ v2: Simplicity and Performance First
 
 It must be easy enough to teach a child and fast enough to cause innovation.
 
+## v2 Status
+|Feature                 |Status|Notes|
+|------------------------|------|-----|
+|FeedForward composition |      |     |
+|Recurrent composition   |      |     |
+|Activation layers       |      |     |
+|Standard layers         |      |     |
+|Convolution layers      |      |     |
+|JSON out                |      |     |
+|JSON in                 |      |     |
+|GPU browser             |      |     |
+|GPU node                |      |     |
+|Layer tests             |      |     |
+|Documentation           |      |     |
+|End to end test coverage|      |     |
+|Demos & Site upgrade    |      |     |
+
 ## Layer PlayGround
 Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feedforward, or recurrent.
 
@@ -90,7 +107,5 @@ net.run([1, 1]); // [0]
 
 ## Distributed learning research
 More to come.
-
-v3: OpenCL support
 
 v4: Unsupervised learning, spiking neural networks, distributed learning, GAN's
