@@ -3,21 +3,22 @@ v2: Simplicity and Performance First
 It must be easy enough to teach a child and fast enough to cause innovation.
 
 ## v2 Status
-|Feature                 |Status|Notes|
-|------------------------|------|-----|
-|FeedForward composition |      |     |
-|Recurrent composition   |      |     |
-|Activation layers       |      |     |
-|Standard layers         |      |     |
-|Convolution layers      |      |     |
-|JSON out                |      |     |
-|JSON in                 |      |     |
-|GPU browser             |      |     |
-|GPU node                |      |     |
-|Layer tests             |      |     |
-|Documentation           |      |     |
-|End to end test coverage|      |     |
-|Demos & Site upgrade    |      |     |
+|Feature                             |Status|Notes|
+|------------------------------------|------|-----|
+|FeedForward composition             |      95%|     |
+|Recurrent composition               |      85%|     Still needs a [DataFormatter](https://github.com/BrainJS/brain.js/blob/master/src/utilities/data-formatter.js) component|
+|Activation layers                   |      100%|     |
+|Standard layers                     |      100%|     |
+|Convolution layers                  |      90%|     Already built, but the GPU algorithms are being tested against CPU algorithms in Convnetjs here: https://github.com/BrainJS/brain.js-cnn-integrity|
+|JSON out                            |      95%|     Done, but would like to test across the board once all layers and networks are finished|
+|JSON in                             |      95%|     Done, but would like to test across the board once all layers and networks are finished|
+|GPU browser                         |      100%|     Done for WebGL2, with WebGL1, and then CPU fallback.  http://gpu.rocks|
+|GPU node                            |      95%|     Will be 98% when GPU.js v2 comes out.  Which already meets the stability of GPU.js v1.  GPU.js v2, will have more stability.  The last 02% will come when this thread/issue is finished:https://github.com/stackgl/headless-gl/issues/142 .  It was an extension that simply was not yet implemented.|
+|Layer tests                         |      90%|     Essentially done, but lets aim for 100% code coverage.|
+|Documentation                       |      50%|     |
+|End to end test coverage            |      50%|     |
+|Demos & Site upgrade                |      40%|     |
+|Upgrade recurrent API to use new API|      0%|     |
 
 ## Layer PlayGround
 Currently we want to focus our efforts on creating a "layer playground", where we have tons of layers, and they can work with any network type, be it feedforward, or recurrent.
