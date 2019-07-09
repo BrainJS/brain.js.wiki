@@ -13,7 +13,7 @@ It must be easy enough to teach a child and fast enough to cause innovation.
 |JSON out                            |      95%|     Done, but would like to test across the board once all layers and networks are finished|
 |JSON in                             |      95%|     Done, but would like to test across the board once all layers and networks are finished|
 |GPU browser                         |      100%|     Done for WebGL2, with WebGL1, and then CPU fallback.  http://gpu.rocks|
-|GPU node                            |      95%|     Will be 98% when GPU.js v2 comes out.  Which already meets the stability of GPU.js v1.  GPU.js v2, will have more stability.  The last 02% will come when this thread/issue is finished:https://github.com/stackgl/headless-gl/issues/142 .  It was an extension that simply was not yet implemented.|
+|GPU node                            |      99.99%|     ~~Will be 98% when GPU.js v2 comes out.  Which already meets the stability of GPU.js v1.  GPU.js v2, will have more stability.  The last 02% will come when this thread/issue is finished:https://github.com/stackgl/headless-gl/issues/142 .  It was an extension that simply was not yet implemented.~~ - Implemented missing features from [HeadlessGL](https://github.com/stackgl/headless-gl)|
 |Layer tests                         |      90%|     Essentially done, but lets aim for 100% code coverage.|
 |Documentation                       |      50%|     |
 |End to end test coverage            |      50%|     |
